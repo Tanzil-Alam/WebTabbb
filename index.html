@@ -54,6 +54,8 @@
         document.getElementById("dateText").innerText = now.toDateString();
     }
 
+    function doSearch() { var q = document.getElementById("searchInput").value.trim(); if (q !== "") { window.location.href = q.indexOf(".") > 0 && q.indexOf(" ") === -1 ? "https://" + q.replace(/^https?:\/\//, "") : "https://www.google.com/search?q=" + encodeURIComponent(q); } }
+
     setInterval(updateClock, 1000);
     updateClock();
 </script>
