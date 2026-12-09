@@ -17,9 +17,21 @@
         <h1>WebTab</h1>
     </div>
     <div style="Position: relative; text-align: center; color: rgb(62, 141, 210);">
-        <P>Hey, Welcome Back To Your Clean Start Page</P>
+        <P id="clockText">00:00:00</P>
+        <P id="dateText">Loading Date...</P>
     </div>
 
 </body>
+
+<script>
+    function updateClock() {
+        var now = new Date();
+        document.getElementById("clockText").innerText = now.toLocaleTimeString();
+        document.getElementById("dateText").innerText = now.toDateString();
+    }
+
+    setInterval(updateClock, 1000);
+    updateClock();
+</script>
 
 </html> <!--Code is Ended, Byee.-->
