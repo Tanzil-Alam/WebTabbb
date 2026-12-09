@@ -28,3 +28,7 @@ For making the background dots stay behind the text and buttons without blocking
 
 # Demo
 for watching the demo, go to - https://tanzil-alam.github.io/WebTabbb/
+
+# Image
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/73881ad8-b211-455e-bc99-35691432e0e2" />
