@@ -17,32 +17,32 @@
 
     <!-- Top Header -->
     <div style="Position: relative; text-align: center; color: rgba(172, 205, 234, 0.87);">
-        <h1>WebTab</h1>
+        <h1 style="color: rgb(62, 141, 210);">WebTab</h1>
     </div>
     <div style="Position: relative; text-align: center; color: rgb(62, 141, 210);">
         <P id="clockText">00:00:00</P>
-        <P id="dateText">Loading Date...</P>
+        <P id="dateText" style="color: rgb(255, 138, 101);">Loading Date...</P>
     </div>
 
     <br><br>
 
     <div style="Position: relative; text-align: center;">
         <input id="searchInput" type="text" placeholder="Search the web or type URL..."
-            style="width: 340px; padding: 10px; font-size: 16px; color: rgb(62, 141, 210); border: 2px solid rgb(62, 141, 210);">
+            style="width: 340px; padding: 10px; font-size: 16px; color: rgb(62, 141, 210); background-color: white; border: 2px solid rgb(38, 198, 218);">
         <button onclick="doSearch()"
-            style="color: rgb(62, 141, 210); background: none; border: 2px solid rgb(62, 141, 210); padding: 10px 20px; font-size: 16px; cursor: pointer; margin-left: 6px;">Search</button>
+            style="color: white; background: rgb(62, 141, 210); border: 2px solid rgb(62, 141, 210); padding: 10px 20px; font-size: 16px; cursor: pointer; margin-left: 6px;">Search</button>
     </div>
 
     <br><br><br>
 
     <div style="Position: relative; text-align: center;">
         <a href="https://github.com"
-            style="text-decoration: none; display: inline-block; margin: 8px; color: rgb(62, 141, 210); border: 2px solid rgb(62, 141, 210); padding: 10px 14px;"><img
+            style="text-decoration: none; display: inline-block; margin: 8px; color: rgb(62, 141, 210); background-color: white; border: 2px solid rgb(102, 187, 106); padding: 10px 14px;"><img
                 src="https://www.google.com/s2/favicons?sz=64&domain=github.com" width="28" height="28" alt="GitHub">
             <P style="margin: 4px 0 0 0;">GitHub</P>
         </a>
         <a href="https://youtube.com"
-            style="text-decoration: none; display: inline-block; margin: 8px; color: rgb(62, 141, 210); border: 2px solid rgb(62, 141, 210); padding: 10px 14px;"><img
+            style="text-decoration: none; display: inline-block; margin: 8px; color: rgb(62, 141, 210); background-color: white; border: 2px solid rgb(255, 138, 101); padding: 10px 14px;"><img
                 src="https://www.google.com/s2/favicons?sz=64&domain=youtube.com" width="28" height="28" alt="YouTube">
             <P style="margin: 4px 0 0 0;">YouTube</P>
         </a>
@@ -65,6 +65,7 @@
 
     setInterval(updateClock, 1000);
     updateClock();
+    makeDots();
 </script>
 
 </html> <!--Code is Ended, Byee.-->
