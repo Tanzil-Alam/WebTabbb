@@ -48,12 +48,20 @@
         </a>
     </div>
 
+    <br><br>
+
+    <div style="Position: relative; text-align: center;">
+        <button onclick="makeDots()"
+            style="color: rgb(171, 71, 188); background: white; border: 1px solid rgb(171, 71, 188); padding: 6px 14px; cursor: pointer;">New
+            Dots</button>
+    </div>
+
 </body>
 
 <script>
     var dotColors = ["rgb(62, 141, 210)", "rgb(255, 138, 101)", "rgb(102, 187, 106)", "rgb(255, 202, 40)", "rgb(171, 71, 188)", "rgb(38, 198, 218)"];
 
-    function makeDots() { var box = document.getElementById("bgDots"); for (var i = 0; i < 65; i++) { var size = Math.floor(Math.random() * 8) + 5; var topPos = Math.floor(Math.random() * 96) + 1; var leftPos = Math.floor(Math.random() * 96) + 1; var col = dotColors[Math.floor(Math.random() * dotColors.length)]; box.innerHTML += '<div style="position: absolute; top: ' + topPos + '%; left: ' + leftPos + '%; width: ' + size + 'px; height: ' + size + 'px; border-radius: 50%; background-color: ' + col + '; opacity: 0.45;"></div>'; } }
+    function makeDots() { var box = document.getElementById("bgDots"); box.innerHTML = ""; for (var i = 0; i < 65; i++) { var size = Math.floor(Math.random() * 8) + 5; var topPos = Math.floor(Math.random() * 96) + 1; var leftPos = Math.floor(Math.random() * 96) + 1; var col = dotColors[Math.floor(Math.random() * dotColors.length)]; box.innerHTML += '<div style="position: absolute; top: ' + topPos + '%; left: ' + leftPos + '%; width: ' + size + 'px; height: ' + size + 'px; border-radius: 50%; background-color: ' + col + '; opacity: 0.45;"></div>'; } }
 
     function updateClock() {
         var now = new Date();
